@@ -1,0 +1,6 @@
+mpi4py
+spacy
+beautifulsoup4
+lxml
+requests
+matplotlib
